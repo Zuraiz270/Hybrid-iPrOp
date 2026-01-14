@@ -1,0 +1,100 @@
+text,emotion,split
+"I felt so alone when my friends went to the party without me.",sadness,train
+"The loss of my grandmother has left a void in my heart.",sadness,train
+"I simply cannot believe they would betray me like that.",anger,train
+"Winning the lottery would change my life forever.",joy,train
+"I am terrified of what might happen next.",fear,train
+"The sudden noise made me jump out of my skin.",surprise,train
+"I love watching the sunset with my partner.",love,train
+"It makes me angry when people are rude to waiters.",anger,train
+"I am so proud of my son for graduating today.",joy,train
+"The darkness in the alleyway gave me the creeps.",fear,train
+"I was shocked to find out the truth about him.",surprise,train
+"She is the most beautiful person I have ever met.",love,train
+"Grief washes over me in waves.",sadness,train
+"I am furious that the flight was cancelled.",anger,train
+"The puppy's excitement was contagious.",joy,train
+"I tremble at the thought of speaking in public.",fear,train
+"His unexpected arrival left me speechless.",surprise,train
+"My heart swells with affection for my family.",love,train
+"I feel so empty inside since he left.",sadness,train
+"This injustice makes my blood boil.",anger,train
+"I am ecstatic about the new job offer.",joy,train
+"The howling wind scares me.",fear,train
+"I can't believe I won first prize!",surprise,train
+"I cherish every moment spent with you.",love,train
+"Tears stream down my face uncontrollably.",sadness,train
+"I hate it when things don't go my way.",anger,train
+"Happiness radiates from her smile.",joy,train
+"I am afraid of failing the exam.",fear,train
+"The plot twist completely caught me off guard.",surprise,train
+"I adore the way he looks at me.",love,train
+"I feel crushed by the weight of my responsibilities.",sadness,train
+"It enrages me to see animals being mistreated.",anger,train
+"I am on cloud nine right now.",joy,train
+"I dread the upcoming meeting with my boss.",fear,train
+"I was astounded by the magician's trick.",surprise,train
+"My love for her grows stronger every day.",love,train
+"I miss the days when we were all together.",sadness,train
+"I resent him for lying to me.",anger,train
+"Joy fills the room whenever she enters.",joy,train
+"The horror movie gave me nightmares.",fear,train
+"I was taken aback by his sudden confession.",surprise,train
+"I am deeply devoted to my children.",love,train
+"A deep melancholy has settled over me.",sadness,train
+"I am indignant about the unfair treatment.",anger,train
+"Celebrations broke out across the city.",joy,train
+"I panic when I can't find my phone.",fear,train
+"The news came as a bolt from the blue.",surprise,train
+"I am passionately in love with life.",love,train
+"I feel rejected and unloved.",sadness,train
+"My temper flared when he cut me off.",anger,train
+"Laughter is the best medicine.",joy,train
+"I am anxious about the future.",fear,train
+"I was dumbfounded by the sheer scale of it.",surprise,train
+"Love conquers all.",love,train
+"I am heartbroken over the breakup.",sadness,train
+"I am mad at myself for making that mistake.",anger,train
+"I feel a sense of elation.",joy,train
+"I am scared of heights.",fear,train
+"It was a startling revelation.",surprise,train
+"I hold him dear to my heart.",love,train
+"Sorrow consumes me.",sadness,train
+"I am pissed off about the delay.",anger,train
+"I am delighted to see you.",joy,train
+"I get nervous in crowded places.",fear,train
+"I was amazed by the view.",surprise,train
+"I have a crush on her.",love,train
+"I feel blue today.",sadness,train
+"Rage blinded me for a moment.",anger,train
+"I am beaming with happiness.",joy,train
+"I am frightened by the thunder.",fear,train
+"I was stunned into silence.",surprise,train
+"I care for him deeply.",love,train
+"I feel down in the dumps.",sadness,train
+"I am irritated by the constant noise.",anger,train
+"I am thrilled about the trip.",joy,train
+"I am worried about my health.",fear,train
+"I was bewildered by the complex instructions.",surprise,train
+"I am fond of my pets.",love,train
+"Despair has taken hold of me.",sadness,train
+"I am outraged by the corruption.",anger,train
+"I am enjoying this moment.",joy,train
+"I accept the unknown with fear.",fear,train
+"It was an eye-opening experience.",surprise,train
+"I am attached to this place.",love,train
+"I feel a deep sense of loss.",sadness,train
+"I am annoyed by his behavior.",anger,train
+"I am grateful for everything.",joy,train
+"I am terrified of spiders.",fear,train
+"I was startled by the alarm.",surprise,train
+"I am enamored with this city.",love,train
+"My heart is heavy with sorrow.",sadness,train
+"I am livid about the mistake.",anger,train
+"I am jumping for joy.",joy,train
+"I am paranoid about security.",fear,train
+"I was flabbergasted by the cost.",surprise,train
+"I have a soft spot for him.",love,train
+"I feel miserable.",sadness,train
+"I am hostile towards the idea.",anger,train
+"I am cheerful today.",joy,train

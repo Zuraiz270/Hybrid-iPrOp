@@ -1,0 +1,24 @@
+# Hybrid iPrOp - Interactive Prompt Optimization Workbench
+# Requirements for Python 3.10+
+
+# Frontend - Taipy GUI (matching official iPrOp stack)
+taipy>=3.0.0
+
+# Meta-Optimizer - Google Gemini API
+google-generativeai>=0.3.0
+
+# Local Scorer - Hugging Face Transformers
+transformers>=4.36.0
+torch>=2.1.0
+
+# Scientific Computing
+scipy>=1.11.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
